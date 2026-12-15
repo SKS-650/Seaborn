@@ -1,0 +1,21 @@
+name: seaborn-learning
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - seaborn>=0.12.2
+  - matplotlib>=3.6.0
+  - pandas>=1.5.0
+  - numpy>=1.23.0
+  - scipy>=1.9.0
+  - jupyter>=1.0.0
+  - jupyterlab>=3.5.0
+  - notebook>=6.5.0
+  - ipykernel>=6.19.0
+  - ipywidgets>=8.0.0
+  - pillow>=9.3.0
+  - statsmodels>=0.13.5
+  - scikit-learn>=1.1.3
+  - pip:
+    - jupyterthemes>=0.20.0
